@@ -12,7 +12,7 @@ Download the repository and open `index.html` in a browser. There is nothing to 
 |---|---|
 | `index.html` | The whole page: content, design and code |
 | `photo.jpg` | Portrait |
-| `ICONS-LICENSE.txt` | Licence for the icons |
+| `third-party/phosphor-icons.txt` | Licence for the icons only |
 
 - Pick a role or a skill to see the experience behind it
 - Drag a slider through the career timeline
@@ -20,4 +20,4 @@ Download the repository and open `index.html` in a browser. There is nothing to 
 
 ## Credits
 
-Icons: [Phosphor Icons](https://phosphoricons.com), MIT License. Built with Claude Code.
+Icons: [Phosphor Icons](https://phosphoricons.com), MIT License (icons only). Built with Claude Code.
